@@ -11,3 +11,5 @@ ERC-20 token on Robinhood Chain (chain ID 4663).
 Source code verified on robinhoodchain.blockscout.com.
 
 ![icon](icon.png)
+
+![icon](icon.png)
