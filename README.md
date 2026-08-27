@@ -9,3 +9,5 @@ ERC-20 token on Robinhood Chain (chain ID 4663).
 - Liquidity locked in a Uniswap V3 position
 
 Source code verified on robinhoodchain.blockscout.com.
+
+![icon](icon.png)
